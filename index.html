@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Living ASCII Portrait</title>
+<style>
+  html, body { margin:0; height:100%; background:#000; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center; }
+  canvas { max-width:92vw; max-height:88vh; display:block; }
+  #hint { position:fixed; bottom:14px; left:0; right:0; text-align:center;
+          font:12px monospace; color:#777; pointer-events:none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hint">tap / click to replay &middot; move your mouse over the portrait</div>
+<script src="photo-data.js"></script>
+<script src="animated-ascii.js"></script>
+</body>
+</html>
